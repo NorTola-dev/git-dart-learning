@@ -21,4 +21,12 @@ class Student {
     stdout.write("Enter student major: ");
     major = stdin.readLineSync();
   }
+
+  void output(){
+    print("ID: $id");
+    print("Name: $name");
+    print("Gender: $gender");
+    print("Age: $age");
+    print("Major: $major");
+  }
 }
