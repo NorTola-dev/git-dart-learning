@@ -1,11 +1,11 @@
 import 'dart:io';
 
 class Student {
-  int ? id;
-  String ? name;
-  String ? gender;
-  int ? age;
-  String ? major;
+  int? id;
+  String? name;
+  String? gender;
+  int? age;
+  String? major;
 
   Student({this.id, this.name, this.gender, this.age, this.major});
 
@@ -22,11 +22,18 @@ class Student {
     major = stdin.readLineSync();
   }
 
-  void output(){
+  void output() {
     print("ID: $id");
     print("Name: $name");
     print("Gender: $gender");
     print("Age: $age");
     print("Major: $major");
   }
+
 }
+
+  void main() {
+    Student stu = Student();
+    stu.inputStudentInfo();
+    stu.output();
+  }
